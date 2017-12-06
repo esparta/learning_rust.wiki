@@ -1,3 +1,3 @@
-* [S](../wiki/Data-Types)
-  * Data Types
-    * Tuples
+* [Variables](../wiki/Variables)
+  * [Data Types](../wiki/Data-Types)
+    * [Tuples](../wiki/Tuples)
