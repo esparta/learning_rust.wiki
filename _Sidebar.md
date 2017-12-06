@@ -1,3 +1,3 @@
-* [S](../data_types)
+* [S](../Data-Types)
   * Data Types
     * Tuples
