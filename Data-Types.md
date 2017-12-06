@@ -1,6 +1,3 @@
-Data Types
-==========
-
 Rust is not much different than interpreted languages trying to
 guess what's the type while assigning a name, if looks like an integer,
 then it is an integer, float, etc.
